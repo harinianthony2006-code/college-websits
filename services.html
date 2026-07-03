@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore our academic courses and student support services. From industry-aligned UG/PG programs to our placement cell, central library, labs, sports, hostels, and scholarships.">
+  <title>Programs & Services | Meenakshi College of Arts and Science</title>
+  
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>" type="image/x-icon">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome 6 CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ==========================================
+       TOP BAR
+       ========================================== -->
+  <div class="top-bar d-none d-lg-block">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <span class="me-3"><i class="fa-solid fa-envelope me-2 text-info"></i><a href="mailto:info@meenakshicollege.edu.in">info@meenakshicollege.edu.in</a></span>
+          <span><i class="fa-solid fa-phone me-2 text-info"></i><a href="tel:+914424801111">+91 44 2480 1111</a></span>
+        </div>
+        <div class="col-md-4 text-end">
+          <a href="#" class="me-3" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="me-3" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="me-3" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       STICKY NAVBAR
+       ========================================== -->
+  <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" id="navLogo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#0066CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+          <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+        </svg>
+        <div class="brand-text">
+          <h1>MEENAKSHI</h1>
+          <span>College of Arts & Science</span>
+        </div>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="services.html">Programs & Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="contact.html#inquiry-form-section" class="btn btn-primary btn-sm px-4 text-white">Apply Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       PAGE BANNER
+       ========================================== -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Programs & Services</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Programs & Services</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MAIN PROGRAMS & SERVICES TABS
+       ========================================== -->
+  <section class="section-padding" id="services-main">
+    <div class="container">
+      <div class="row">
+        
+        <!-- Sidebar Navigation (Pills) -->
+        <div class="col-lg-3 mb-5 mb-lg-0 scroll-animate">
+          <div class="nav flex-column nav-pills nav-pills-custom" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+            <button class="nav-link active" id="v-pills-courses-tab" data-bs-toggle="pill" data-bs-target="#v-pills-courses" type="button" role="tab" aria-controls="v-pills-courses" aria-selected="true">
+              <i class="fa-solid fa-graduation-cap me-2"></i> Academic Courses
+            </button>
+            <button class="nav-link" id="v-pills-placement-tab" data-bs-toggle="pill" data-bs-target="#v-pills-placement" type="button" role="tab" aria-controls="v-pills-placement" aria-selected="false">
+              <i class="fa-solid fa-briefcase me-2"></i> Placement Cell
+            </button>
+            <button class="nav-link" id="v-pills-library-tab" data-bs-toggle="pill" data-bs-target="#v-pills-library" type="button" role="tab" aria-controls="v-pills-library" aria-selected="false">
+              <i class="fa-solid fa-book-open me-2"></i> Central Library
+            </button>
+            <button class="nav-link" id="v-pills-labs-tab" data-bs-toggle="pill" data-bs-target="#v-pills-labs" type="button" role="tab" aria-controls="v-pills-labs" aria-selected="false">
+              <i class="fa-solid fa-computer me-2"></i> Computer Labs
+            </button>
+            <button class="nav-link" id="v-pills-sports-tab" data-bs-toggle="pill" data-bs-target="#v-pills-sports" type="button" role="tab" aria-controls="v-pills-sports" aria-selected="false">
+              <i class="fa-solid fa-medal me-2"></i> Sports & Gym
+            </button>
+            <button class="nav-link" id="v-pills-activities-tab" data-bs-toggle="pill" data-bs-target="#v-pills-activities" type="button" role="tab" aria-controls="v-pills-activities" aria-selected="false">
+              <i class="fa-solid fa-users-viewfinder me-2"></i> NSS & Culturals
+            </button>
+            <button class="nav-link" id="v-pills-scholarships-tab" data-bs-toggle="pill" data-bs-target="#v-pills-scholarships" type="button" role="tab" aria-controls="v-pills-scholarships" aria-selected="false">
+              <i class="fa-solid fa-hand-holding-dollar me-2"></i> Scholarships
+            </button>
+            <button class="nav-link" id="v-pills-hostels-tab" data-bs-toggle="pill" data-bs-target="#v-pills-hostels" type="button" role="tab" aria-controls="v-pills-hostels" aria-selected="false">
+              <i class="fa-solid fa-hotel me-2"></i> Hostel Facilities
+            </button>
+          </div>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="col-lg-9 scroll-animate delay-200">
+          <div class="tab-content" id="v-pills-tabContent">
+            
+            <!-- 1. ACADEMIC COURSES -->
+            <div class="tab-pane fade show active" id="v-pills-courses" role="tabpanel" aria-labelledby="v-pills-courses-tab">
+              <div class="mb-4">
+                <h3 class="mb-3">Our Academic Programs</h3>
+                <p class="text-muted">Meenakshi College of Arts and Science provides a diverse portfolio of undergraduate and postgraduate courses designed to equip students for global corporate environments and research initiatives.</p>
+              </div>
+
+              <!-- UG Courses Section -->
+              <h4 class="border-bottom pb-2 mb-4 text-primary">Undergraduate (UG) Programs <span class="fs-6 text-muted fw-normal">(3-Year Duration)</span></h4>
+              <div class="row g-4 mb-5">
+                <!-- Course 1 -->
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between align-items-start">
+                        <span class="badge bg-primary-subtle text-primary mb-2">B.C.A</span>
+                        <span class="small text-muted"><i class="fa-regular fa-clock me-1"></i> Full Time</span>
+                      </div>
+                      <h5 class="card-title mt-2">Bachelor of Computer Applications</h5>
+                      <p class="text-muted small">Comprehensive curriculum featuring Object-Oriented Programming, Database Management (SQL), Software Engineering principles, and cloud-computing basics.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Course 2 -->
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between align-items-start">
+                        <span class="badge bg-primary-subtle text-primary mb-2">B.B.A</span>
+                        <span class="small text-muted"><i class="fa-regular fa-clock me-1"></i> Full Time</span>
+                      </div>
+                      <h5 class="card-title mt-2">Bachelor of Business Administration</h5>
+                      <p class="text-muted small">Specializations in Marketing Strategy, Human Resource Planning, Financial Analytics, Logistics, and Entrepreneurship modules.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Course 3 -->
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between align-items-start">
+                        <span class="badge bg-primary-subtle text-primary mb-2">B.Com (Gen)</span>
+                        <span class="small text-muted"><i class="fa-regular fa-clock me-1"></i> Full Time</span>
+                      </div>
+                      <h5 class="card-title mt-2">Bachelor of Commerce</h5>
+                      <p class="text-muted small">Focus on Corporate Accounting, Taxation Laws, Audit Standards, Corporate Law, and Banking Operations.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Course 4 -->
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between align-items-start">
+                        <span class="badge bg-primary-subtle text-primary mb-2">B.Sc. Biotech</span>
+                        <span class="small text-muted"><i class="fa-regular fa-clock me-1"></i> Full Time</span>
+                      </div>
+                      <h5 class="card-title mt-2">B.Sc. Biotechnology</h5>
+                      <p class="text-muted small">Hands-on practice in Molecular Genetics, Plant Tissue Culture, Biochemistry, Microbiology, and Bio-informatics applications.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PG Courses Section -->
+              <h4 class="border-bottom pb-2 mb-4 text-primary">Postgraduate (PG) Programs <span class="fs-6 text-muted fw-normal">(2-Year Duration)</span></h4>
+              <div class="row g-4">
+                <!-- Course 1 -->
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between align-items-start">
+                        <span class="badge bg-primary-subtle text-primary mb-2">M.C.A</span>
+                        <span class="small text-muted"><i class="fa-regular fa-clock me-1"></i> Full Time</span>
+                      </div>
+                      <h5 class="card-title mt-2">Master of Computer Applications</h5>
+                      <p class="text-muted small">Advanced concepts in Artificial Intelligence, Neural Networks, Cyber Security Frameworks, Mobile App SDKs, and enterprise project management.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Course 2 -->
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between align-items-start">
+                        <span class="badge bg-primary-subtle text-primary mb-2">M.B.A</span>
+                        <span class="small text-muted"><i class="fa-regular fa-clock me-1"></i> Full Time</span>
+                      </div>
+                      <h5 class="card-title mt-2">Master of Business Administration</h5>
+                      <p class="text-muted small">Designed for future executives. Focus on Strategic Leadership, Business Intelligence, Digital Media Marketing, and Global Finance systems.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. PLACEMENT CELL -->
+            <div class="tab-pane fade" id="v-pills-placement" role="tabpanel" aria-labelledby="v-pills-placement-tab">
+              <div class="row g-4">
+                <div class="col-lg-7">
+                  <h3 class="mb-3">Placement Training & Recruitments</h3>
+                  <p class="text-muted">The dedicated Placement Cell at Meenakshi College coordinates campus interviews, invites top-tier multinational recruiters, and trains students to clear corporate selection pathways.</p>
+                  
+                  <h5 class="mt-4 mb-3">Pre-Placement Training Modules:</h5>
+                  <ul class="list-unstyled">
+                    <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> <strong>Aptitude Development:</strong> Quantitative tricks, logical reasoning, and verbal skills.</li>
+                    <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> <strong>Technical Mock-ups:</strong> Mock coding exams and technical interviews by corporate mentors.</li>
+                    <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i> <strong>Soft Skills Workshops:</strong> Resume building, group discussion topics, and corporate etiquette training.</li>
+                  </ul>
+                  
+                  <div class="bg-light p-4 rounded-3 border-start border-primary border-4 mt-4">
+                    <h6 class="mb-1 fw-bold text-primary">Over 40+ Corporate Partners</h6>
+                    <p class="small text-muted mb-0">Our students are routinely hired by TCS, Wipro, Cognizant, Accenture, ICICI Bank, and HCL.</p>
+                  </div>
+                </div>
+                <div class="col-lg-5">
+                  <div class="card custom-card bg-primary text-white border-none p-4 text-center">
+                    <div class="fs-1 mb-3 text-info"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>98%</h3>
+                    <p class="mb-3 fw-semibold">Placement Rate (2025 Batch)</p>
+                    <hr class="bg-white my-3">
+                    <div class="row text-center g-2">
+                      <div class="col-6">
+                        <h4 class="mb-0 text-info">350+</h4>
+                        <small class="small text-white-50">Offers Made</small>
+                      </div>
+                      <div class="col-6">
+                        <h4 class="mb-0 text-info">12 LPA</h4>
+                        <small class="small text-white-50">Highest Package</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. CENTRAL LIBRARY -->
+            <div class="tab-pane fade" id="v-pills-library" role="tabpanel" aria-labelledby="v-pills-library-tab">
+              <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&h=300&q=80" alt="Library Banner" class="img-fluid rounded-4 shadow-sm w-100 mb-4" style="object-fit: cover; height: 250px;">
+              <h3 class="mb-3">Central Digital Library</h3>
+              <p class="text-muted">Our central library is a peaceful space for scholars. It features open-access book stacks, reference shelves, comfortable study desks, and a specialized digital resources section.</p>
+              
+              <div class="row g-4 mt-2">
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <h5>Physical Holdings</h5>
+                      <p class="text-muted small">Over 45,000 reference manuals, academic texts, and magazines. Dedicated zones for competitive exams resources.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <h5>Digital Databases</h5>
+                      <p class="text-muted small">Access DELNET, N-LIST, IEEE, and NDLI digital libraries. Includes high-speed computer terminals for research work.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. COMPUTER LABS -->
+            <div class="tab-pane fade" id="v-pills-labs" role="tabpanel" aria-labelledby="v-pills-labs-tab">
+              <h3 class="mb-3">Advanced Computing Laboratories</h3>
+              <p class="text-muted">Meenakshi College has state-of-the-art computer labs with high-end workstations, dedicated server configurations, and specialized engineering tools.</p>
+              
+              <div class="row g-4 mt-2">
+                <div class="col-md-4 text-center">
+                  <div class="p-4 border rounded-3 bg-light shadow-sm">
+                    <div class="fs-2 text-primary mb-2"><i class="fa-solid fa-desktop"></i></div>
+                    <h5>350+ systems</h5>
+                    <p class="small text-muted mb-0">High-performance workstations with individual UPS setups.</p>
+                  </div>
+                </div>
+                <div class="col-md-4 text-center">
+                  <div class="p-4 border rounded-3 bg-light shadow-sm">
+                    <div class="fs-2 text-primary mb-2"><i class="fa-solid fa-wifi"></i></div>
+                    <h5>1 Gbps speed</h5>
+                    <p class="small text-muted mb-0">High-speed fiber connectivity covering the entire campus.</p>
+                  </div>
+                </div>
+                <div class="col-md-4 text-center">
+                  <div class="p-4 border rounded-3 bg-light shadow-sm">
+                    <div class="fs-2 text-primary mb-2"><i class="fa-solid fa-code"></i></div>
+                    <h5>Modern Tools</h5>
+                    <p class="small text-muted mb-0">Pre-installed software IDEs, database suites, and ML tools.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. SPORTS & GYM -->
+            <div class="tab-pane fade" id="v-pills-sports" role="tabpanel" aria-labelledby="v-pills-sports-tab">
+              <h3 class="mb-3">Athletics, Gym, and Sports Fields</h3>
+              <p class="text-muted">We prioritize physical development alongside academics. Our sports department provides coaching facilities, tracks, fields, and indoor games equipment.</p>
+              
+              <div class="row g-4 mt-3">
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <h5 class="text-primary"><i class="fa-solid fa-basketball me-2"></i> Outdoor Sports Grounds</h5>
+                      <p class="text-muted small">Includes basketball courts, tennis courts, volleyball grids, a cricket pitch, and a 400-meter athletic running track.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="card custom-card">
+                    <div class="card-body">
+                      <h5 class="text-primary"><i class="fa-solid fa-dumbbell me-2"></i> Gymnasium & Indoors</h5>
+                      <p class="text-muted small">Features a fully equipped gym with fitness trainers, indoor table tennis, badminton courts, chess tables, and carrom setups.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. NSS & CULTURAL ACTIVITIES -->
+            <div class="tab-pane fade" id="v-pills-activities" role="tabpanel" aria-labelledby="v-pills-activities-tab">
+              <h3 class="mb-3">Social Services (NSS) & Cultural Clubs</h3>
+              <p class="text-muted">Student clubs provide active platforms to discover creative outlets and serve local communities through national schemes.</p>
+              
+              <div class="row g-4 mt-3">
+                <div class="col-md-6">
+                  <div class="card custom-card border-start border-success border-4">
+                    <div class="card-body">
+                      <h5 class="text-success"><i class="fa-solid fa-hands-holding-child me-2"></i> NSS / NCC Division</h5>
+                      <p class="text-muted small">Participate in blood donation drives, village adoptions, tree plantation campaigns, health camps, and national integration camps.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="card custom-card border-start border-warning border-4">
+                    <div class="card-body">
+                      <h5 class="text-warning"><i class="fa-solid fa-guitar me-2"></i> Fine Arts & Cultural Guild</h5>
+                      <p class="text-muted small">Organizes drama plays, debating rounds, visual arts gallery displays, and our annual national inter-collegiate festival, 'FUSION'.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. SCHOLARSHIP SUPPORT -->
+            <div class="tab-pane fade" id="v-pills-scholarships" role="tabpanel" aria-labelledby="v-pills-scholarships-tab">
+              <h3 class="mb-3">Financial Aid & Scholarship Support</h3>
+              <p class="text-muted">We ensure that financial constraints do not stand in the way of academic merit. The college administrative office processes several government-sponsored and private scholarships.</p>
+              
+              <div class="card custom-card mt-4">
+                <div class="card-body">
+                  <h5 class="card-title text-primary">Available Scholarship Categories:</h5>
+                  <ol class="list-group list-group-numbered list-group-flush mt-3">
+                    <li class="list-group-item d-flex justify-content-between align-items-start border-0 py-3">
+                      <div class="ms-2 me-auto">
+                        <div class="fw-bold">Academic Merit Scholarships</div>
+                        <p class="small text-muted mb-0">Offered to students scoring above 95% in pre-university examinations.</p>
+                      </div>
+                      <span class="badge bg-primary rounded-pill">Up to 100% Waiver</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start border-0 py-3">
+                      <div class="ms-2 me-auto">
+                        <div class="fw-bold">Sports Excellence Scholarship</div>
+                        <p class="small text-muted mb-0">For state and national level athletes participating in university sports leagues.</p>
+                      </div>
+                      <span class="badge bg-primary rounded-pill">Partial Fee Waivers</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start border-0 py-3">
+                      <div class="ms-2 me-auto">
+                        <div class="fw-bold">Government Merit-cum-Means Scheme</div>
+                        <p class="small text-muted mb-0">Tuition concessions processed for underrepresented communities and first-generation learners.</p>
+                      </div>
+                      <span class="badge bg-primary rounded-pill">As per State norms</span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8. HOSTEL FACILITIES -->
+            <div class="tab-pane fade" id="v-pills-hostels" role="tabpanel" aria-labelledby="v-pills-hostels-tab">
+              <h3 class="mb-3">Residential Hostel Accommodation</h3>
+              <p class="text-muted">Our campus has separate residential buildings for boys and girls, offering students a safe, comfortable, and collaborative home away from home.</p>
+              
+              <div class="row g-4 mt-3">
+                <div class="col-md-6">
+                  <div class="p-4 border rounded-3 bg-light shadow-sm">
+                    <h5 class="fw-bold"><i class="fa-solid fa-door-open text-primary me-2"></i> Room Layouts</h5>
+                    <p class="small text-muted">Spacious double and triple occupancy rooms with study tables, storage wardrobes, and attached restrooms. Includes laundry facilities.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-4 border rounded-3 bg-light shadow-sm">
+                    <h5 class="fw-bold"><i class="fa-solid fa-utensils text-primary me-2"></i> Dining & Security</h5>
+                    <p class="small text-muted">A modern dining hall serving nutritious vegetarian and non-vegetarian menus. 24/7 security wardens and resident nurses are on call.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="custom-footer">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Col 1: About -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="35" height="35" fill="none" stroke="#00D2C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+            </svg>
+            <div>
+              <h2>MEENAKSHI</h2>
+              <span>College of Arts & Science</span>
+            </div>
+          </div>
+          <p class="small mt-3">Established with a vision to provide value-based education to future generations, Meenakshi College of Arts and Science is a center of academic excellence and leadership development.</p>
+          <div class="footer-social-icons">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <!-- Col 2: Quick Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-angle-right me-2 text-info"></i>Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-angle-right me-2 text-info"></i>About College</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-angle-right me-2 text-info"></i>Our Services</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-angle-right me-2 text-info"></i>Contact Us</a></li>
+          </ul>
+        </div>
+        <!-- Col 3: Courses -->
+        <div class="col-lg-3 col-md-6 col-6">
+          <h3 class="footer-heading">Programs</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#courses"><i class="fa-solid fa-angle-right me-2 text-info"></i>Computer Applications</a></li>
+            <li><a href="services.html#courses"><i class="fa-solid fa-angle-right me-2 text-info"></i>Business Administration</a></li>
+            <li><a href="services.html#courses"><i class="fa-solid fa-angle-right me-2 text-info"></i>Science & Tech</a></li>
+            <li><a href="services.html#courses"><i class="fa-solid fa-angle-right me-2 text-info"></i>Post Graduate Courses</a></li>
+          </ul>
+        </div>
+        <!-- Col 4: Contact Details -->
+        <div class="col-lg-3 col-md-6">
+          <h3 class="footer-heading">Contact Details</h3>
+          <p class="small mb-2"><i class="fa-solid fa-location-dot me-2 text-info"></i>No. 12, Main Road, Kodambakkam, Chennai, Tamil Nadu - 600024</p>
+          <p class="small mb-2"><i class="fa-solid fa-phone me-2 text-info"></i>+91 44 2480 1111</p>
+          <p class="small mb-2"><i class="fa-solid fa-envelope me-2 text-info"></i>info@meenakshicollege.edu.in</p>
+          <p class="small"><i class="fa-solid fa-clock me-2 text-info"></i>Mon - Sat: 9:00 AM - 4:00 PM</p>
+        </div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer-bottom text-center">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-md-start mb-2 mb-md-0">
+            <p class="mb-0">&copy; 2026 Meenakshi College of Arts and Science. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <p class="mb-0">Designed by Antigravity | <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       SCROLL TO TOP BUTTON
+       ========================================== -->
+  <button id="scrollToTopBtn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Bootstrap 5 Bundle JS (with Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
